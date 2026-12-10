@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+plotly
+requests
+scikit-learn
+# optional, for the music analyser: librosa
+# for tests: pytest
