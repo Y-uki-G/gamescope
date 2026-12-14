@@ -63,6 +63,10 @@ py -m streamlit run app.py
 
 ## Limits
 
+
+##Link
+https://gamescope-n3fxsrhxhmqvyrz8td2nzr.streamlit.app/
+
 - Sales are estimates, never official numbers.
 - Tracks the most-played games (20–150, slider in the sidebar) plus any game you add by name. More games = slower first load.
 - Old time windows use weekly/monthly review buckets, so short windows far in the past are spread evenly over those buckets.
